@@ -1,0 +1,16 @@
+Practical 25
+============
+
+AIM:
+Implement a Structure for student details. Store multiple students in an array. and d" I
+their information.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+their information.
+Concept Used:
+1. Structure: Used to group different types of data such as student name, roll number,
+and marks.
+2. Array of Structures: Used to store details of multiple students.
+3. String Handling: Used to store student names.
+4. Loops: Used to input and display information of multiple students.
+5. Input and Output Functions: Used to accept and display student details.

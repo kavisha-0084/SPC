@@ -1,0 +1,16 @@
+Practical 2
+===========
+
+AIM:
+Write a simple C program to print *Hello, C!" on the screen. Include comments,
+experiment With maino function and basic syntax. Compile and run the program.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+experiment With maino function and basic syntax. Compile and run the program.
+Concept Used:
+1. C Language: Basic syntax and structure of a C program.
+2. Header File: #include <stdio.h> is used for standard input/output operations.
+3. Main Function: main() is the entry point of a C program.
+4. Comments: Comments are used to explain the code. (// for single-line comments).
+5. printf(): Used to display text on the screen.
+6. Return Statement: return 0; indicates successful program execution.

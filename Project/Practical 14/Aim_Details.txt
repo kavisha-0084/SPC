@@ -1,0 +1,18 @@
+Practical 14
+============
+
+AIM:
+Implement a program to generate the Fibonacci series.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+Concept Used:
+1. Fibonacci Series: A sequence of numbers in which each number is the sum of the
+previous two numbers. The series starts with 0 and 1.
+2. While Loop: Used to repeatedly generate Fibonacci numbers until the required
+number of terms is reached.
+3. Variables: Used to store the first number, second number, and next number in the
+series.
+4. Addition Operator (+): Used to calculate the next Fibonacci number.
+5. Increment Operator (++): Used to increase the loop counter.
+6. scanf(): Used to accept the number of terms from the user.
+7. printf(): Used to display the Fibonacci series.

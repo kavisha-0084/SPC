@@ -1,0 +1,13 @@
+Practical 24
+============
+
+AIM:
+Use array concept to find transpose Of a Matrix
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+Concept Used:
+1. Two-Dimensional Arrays: Used to store matrix elements in rows and columns.
+2. Nested Loops: Used to access and traverse matrix elements.
+3. Matrix Transpose: Converts rows into columns and columns into rows.
+4. Array Indexing: Used to interchange row and column positions.
+5. Input and Output Operations: Used to accept and display matrix elements.

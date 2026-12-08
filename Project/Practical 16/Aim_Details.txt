@@ -1,0 +1,28 @@
+Practical 16
+============
+
+AIM:
+Write a program to print the following patterns:
+
+(a)
+*
+* *
+* * *
+* * * *
+* * * * *
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+(a)
+*
+* *
+* * *
+* * * *
+* * * * *
+Concept Used:
+1. Nested For Loop: A loop inside another loop is used to print patterns.
+2. Outer Loop: Controls the number of rows in the pattern.
+3. Inner Loop: Controls the number of stars printed in each row.
+4. printf() Function: Used to print stars on the same line and move to the next line.
+5. Increment Operator (++): Increases the row and column counters.
+6. Loop Control: The outer loop runs 5 times, while the inner loop prints stars
+according to the current row number.

@@ -1,0 +1,17 @@
+Practical 29
+============
+
+AIM:
+Write a menu driven program to show the use Of in-built string functions like strlen,
+strcpy, strcm, strrev, etc.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+strcpy, strcm, strrev, etc.
+Concept Used:
+1. Strings: A string is a collection of characters terminated by a null character (\0).
+2. String Library: The header file string.h is used to perform string operations.
+3. strlen(): Used to find the length of a string.
+4. strcpy(): Used to copy one string into another.
+5. strcmp(): Used to compare two strings.
+6. strcat(): Used to concatenate (join) two strings.
+7. strrev(): Used to reverse a string (available in some compilers, such as Turbo C).

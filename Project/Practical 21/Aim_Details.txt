@@ -1,0 +1,16 @@
+Practical 21
+============
+
+AIM:
+Create a program to store marks of students in an array, calculate total, average, and
+find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+find highest/lowest marks. Also implement a 2D array for matrix addition.
+Concept Used:
+1. Arrays: Used to store multiple student marks in a single variable.
+2. One-Dimensional Array: Stores the marks of students.
+3. Two-Dimensional Array: Stores elements of matrices in rows and columns.
+4. Loops: Used to input, display, and process array elements.
+5. Conditional Statements: Used to find the highest and lowest marks.
+6. Arithmetic Operations: Used to calculate total, average, and matrix addition.

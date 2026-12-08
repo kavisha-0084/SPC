@@ -1,0 +1,21 @@
+Practical 15
+============
+
+AIM:
+Write the following programs using the switch statement: (i) To check whether an
+input alphabet is a vowel or consonant. (ii) To check whether an input number is positive,
+negative, or zero.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+input alphabet is a vowel or consonant. (ii) To check whether an input number is positive,
+negative, or zero.
+Concept Used:
+1. Switch-Case Statement: Used to execute a particular block of code based on the
+value of an expression.
+2. Character Data Type (char): Used to store a single alphabet.
+3. Integer Data Type (int): Used to store numerical values.
+4. Break Statement: Terminates a case and prevents execution of the next case.
+5. Default Statement: Executes when none of the specified cases match.
+6. Conditional Checking: Used to identify vowels, consonants, positive numbers,
+negative numbers, and zero.
+7. Input/Output Functions: scanf() accepts input, and printf() displays the result.

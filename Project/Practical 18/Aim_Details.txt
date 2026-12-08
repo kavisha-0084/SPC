@@ -1,0 +1,18 @@
+Practical 18
+============
+
+AIM:
+Write program to Display prime Numbers Between Intervals Using Function.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+Concept Used:
+1. Prime Number: A prime number is a number greater than 1 that is divisible only by
+1 and itself. Examples: 2, 3, 5, 7, 11.
+2. User-Defined Function: A function created by the programmer to perform a specific
+task. Here, a function is used to check whether a number is prime or not.
+3. Function Calling: Used to execute the function whenever required in the program.
+4. For Loop: Used to check whether a number is divisible by any number other than 1
+and itself.
+5. If-Else Statement: Used to determine whether a number is prime or not.
+6. Return Statement: Returns the result from the function to the main function.
+7. scanf() and printf(): Used to accept input and display the prime numbers.

@@ -1,0 +1,22 @@
+Practical 4
+===========
+
+AIM:
+Write a C program to take user input of name, age, and marks in three subjects. Print
+the details in a formatted way.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+the details in a formatted way.
+Concept Used:
+1. Variables: Used to store name, age, and marks.
+2. Data Types: char, int, and float are used to store different types of data.
+3. Input Function (scanf()): Used to accept input from the user.
+4. Output Function (printf()): Used to display information on the screen.
+5. Format Specifiers:
+o
+%s – String
+o
+%d – Integer
+o
+%f – Floating-point number
+6. Arithmetic Operations: Used to calculate the total and average marks.

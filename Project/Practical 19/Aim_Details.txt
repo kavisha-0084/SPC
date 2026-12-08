@@ -1,0 +1,23 @@
+Practical 19
+============
+
+AIM:
+Write user-defined functions for (a) calculating factorial, (b) checking prime number
+and (c) swapping in two numbers.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+and (c) swapping in two numbers.
+Concept Used:
+1. User-Defined Functions: Functions created by the programmer to perform specific
+tasks.
+2. Function Declaration: Specifies the function name, return type, and parameters
+before its use.
+3. Function Definition: Contains the actual statements that perform the required
+operation.
+4. Function Calling: Executes a function whenever it is required.
+5. Factorial: The factorial of a number is the product of all positive integers from 1 to
+that number. For example, \(5! = 5 \times 4 \times 3 \times 2 \times 1 = 120\).
+6. Prime Number: A number greater than 1 that is divisible only by 1 and itself.
+7. Swapping: The process of exchanging the values of two variables using a temporary
+variable.
+8. Return Statement: Used to return a value from a function.

@@ -1,0 +1,23 @@
+Practical 8
+===========
+
+AIM:
+Write a program using ternary Operator to find the maximum Of three numbers. perform
+type casting between int, float, and char types.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+type casting between int, float, and char types.
+Concept Used:
+1. Ternary Operator (?:): A conditional operator used as a short alternative to the if-
+else statement. It checks a condition and returns one of two values.
+2. Type Casting: The process of converting one data type into another.
+3. Implicit Type Conversion: Automatically converts one data type into another by the
+compiler.
+4. Explicit Type Casting: Manually converts a data type using the casting operator.
+5. Data Types:
+o
+int – Stores integer values.
+o
+float – Stores decimal values.
+o
+char – Stores a single character.

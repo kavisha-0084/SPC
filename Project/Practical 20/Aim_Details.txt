@@ -1,0 +1,17 @@
+Practical 20
+============
+
+AIM:
+Experiment with auto, static, register, and extern variables.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+Concept Used:
+1. Storage Classes: Storage classes define the scope, lifetime, visibility, and storage
+location of variables.
+2. auto: It is the default storage class for local variables. Its lifetime is limited to the
+block in which it is declared.
+3. static: A static variable retains its value between function calls and is initialized only
+once.
+4. register: It suggests that the compiler store the variable in a CPU register for faster
+access. The compiler may ignore this request.
+5. extern: It declares a global variable that is defined elsewhere in the program.

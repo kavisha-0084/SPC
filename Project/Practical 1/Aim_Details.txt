@@ -1,0 +1,32 @@
+Practical 1
+===========
+
+AIM:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello,
+World!" program.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+World!" program.
+Concept Used:
+
+C Programming Language: A general-purpose, procedural programming language.
+
+Compiler (GCC): Converts C source code into machine-executable code.
+
+IDE (Code::Blocks): An Integrated Development Environment used to write,
+compile, debug, and execute programs.
+
+Basic Output Function: printf() is used to display output on the screen.
+
+Header File: stdio.h provides standard input/output functions.
+Steps to Execute
+1. Download and install Code::Blocks with the MinGW/GCC compiler.
+2. Open Code::Blocks IDE.
+3. Create a new C project or an empty C source file.
+4. Write the Hello World program.
+5. Save the file as Practical_1.c.
+6. Click Build and Run (F9).
+7. The output window displays Hello, World!.
+Result
+Successfully installed and configured the C compiler, set up the IDE, and compiled and
+executed the first C program to display Hello, World!.

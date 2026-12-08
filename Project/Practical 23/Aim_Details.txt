@@ -1,0 +1,14 @@
+Practical 23
+============
+
+AIM:
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+Concept Used:
+1. Two-Dimensional Arrays: Used to store matrix elements in rows and columns.
+2. Nested Loops: Used to access and process matrix elements.
+3. Matrix Multiplication: Each element of the resultant matrix is calculated by
+multiplying corresponding row and column elements and adding their products.
+4. Conditional Statements: Used to check whether matrix multiplication is possible.
+5. Arithmetic Operations: Used to perform multiplication and addition.

@@ -1,0 +1,13 @@
+Practical 27
+============
+
+AIM:
+Create a program to add two complex numbers using the concept Of Structures in C.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+Concept Used:
+1. Structure: Used to group the real and imaginary parts of a complex number.
+2. User-Defined Data Type: Used to define a structure for storing complex numbers.
+3. Input and Output Functions: Used to accept and display complex numbers.
+4. Arithmetic Operations: Used to add the real and imaginary parts separately.
+5. Structure Variables: Used to store two complex numbers and their sum.

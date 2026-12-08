@@ -1,0 +1,13 @@
+Practical 22
+============
+
+AIM:
+Practice while an array of integers is given, find all duplicates in the array.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+Concept Used:
+1. Arrays: Used to store a collection of integer elements.
+2. Loops: Used to traverse and compare array elements.
+3. Conditional Statements: Used to check whether an element is repeated.
+4. Nested Loops: Used to compare each element with the remaining elements.
+5. Duplicate Detection: Identifies elements that occur more than once in the array.

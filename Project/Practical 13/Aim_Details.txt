@@ -1,0 +1,19 @@
+Practical 13
+============
+
+AIM:
+Create a program to count the digits in a number and then print the reverse Of the
+number also.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+number also.
+Concept Used:
+1.  While Loop: Used to repeatedly execute statements until the given condition
+becomes false.
+2. Modulus Operator (%): Used to extract the last digit of a number.
+3. Division Operator (/): Used to remove the last digit from a number.
+4. Digit Counting: A counter variable is incremented each time a digit is extracted.
+5. Number Reversing: The reverse number is calculated by multiplying the current
+reverse by 10 and adding the extracted digit.
+6. Conditional Statements: Used to handle positive and negative numbers.
+7. printf() and scanf(): Used to accept input and display the output.

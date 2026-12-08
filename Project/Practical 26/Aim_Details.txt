@@ -1,0 +1,14 @@
+Practical 26
+============
+
+AIM:
+Create a program to add two distances in inch & feet using the concept Of structures.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+Concept Used:
+1. Structure: Used to group feet and inches into a single data type.
+2. User-Defined Data Type: Used to define a structure for storing distance.
+3. Input and Output Functions: Used to accept and display distances.
+4. Arithmetic Operations: Used to add two distances.
+5. Conditional Statements: Used to convert inches into feet when the total inches are
+12 or more.

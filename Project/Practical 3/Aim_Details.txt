@@ -1,0 +1,21 @@
+Practical 3
+===========
+
+AIM:
+Write a program using macros and preprocessor directives. Use *define to create
+constants and include stdio.h. Demonstrate the effect Of comments in your code.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+constants and include stdio.h. Demonstrate the effect Of comments in your code.
+Concept Used:
+1. Preprocessor Directives: Instructions processed before the actual compilation of a C
+program.
+2. #include <stdio.h>: Includes the standard input/output header file.
+3. #define: Used to define macros and symbolic constants.
+4. Macros: Allow us to define reusable values or expressions.
+5. Comments: Used to explain the code. Comments are ignored by the compiler.
+o
+// – Single-line comment.
+o
+/* ... */ – Multi-line comment.
+6. printf(): Displays output on the screen.

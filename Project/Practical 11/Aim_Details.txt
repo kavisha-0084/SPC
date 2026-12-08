@@ -1,0 +1,16 @@
+Practical 11
+============
+
+AIM:
+Create a program using while loop to print the sum of first n natural numbers.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+Concept Used:
+1. While Loop: An entry-controlled loop that repeatedly executes a block of statements
+as long as the given condition is true.
+2. Natural Numbers: Positive integers starting from 1, such as 1, 2, 3, 4, 5, etc.
+3. Variables: Used to store the number, counter, and sum.
+4. Initialization: Assigning initial values to variables before executing the loop.
+5. Increment Operator (++): Increases the counter by 1 after every iteration.
+6. Accumulator: The sum variable stores the cumulative total of natural numbers.
+7. scanf() and printf(): Used to accept input and display the result.

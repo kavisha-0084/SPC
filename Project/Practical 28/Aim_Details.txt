@@ -1,0 +1,18 @@
+Practical 28
+============
+
+AIM:
+. Implement in C to Store the information of five employees using both concepts i.e.
+array of structure and array within structure.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+array of structure and array within structure.
+Concept Used:
+1. Structure: Used to group different types of employee information, such as employee
+ID, name, and salary.
+2. Array of Structures: Used to store information about five employees using an array
+of structure variables.
+3. Array Within Structure: Used to store multiple employee records inside a single
+structure using an array member.
+4. Nested Loops: Used to access and process employee information.
+5. Input and Output Functions: Used to accept and display employee details.

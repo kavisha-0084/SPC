@@ -1,0 +1,52 @@
+Practical 7
+===========
+
+AIM:
+..Implement a program to perform arithmetic, relational, logical, assignment,
+increment/decrement, and bitwise operations. Display results clearly.
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+increment/decrement, and bitwise operations. Display results clearly.
+Concept Used:
+1.Arithmetic Operators: Used to perform mathematical operations.
+
++ Addition
+
+- Subtraction
+
+* Multiplication
+
+/ Division
+
+% Modulus
+2. Relational Operators: Used to compare two values.
+
+==, !=, >, <, >=, <=
+3. Logical Operators: Used to combine conditions.
+
+&& Logical AND
+
+|| Logical OR
+
+! Logical NOT
+4. Assignment Operators: Used to assign or update variable values.
+
+=, +=, -=, *=, /=
+5. Increment/Decrement Operators: Used to increase or decrease a variable by one.
+
+++ Increment
+
+-- Decrement
+6. Bitwise Operators: Perform operations on individual bits of integer values.
+
+& AND
+
+| OR
+
+^ XOR
+
+~ NOT
+
+<< Left Shift
+
+>> Right Shift

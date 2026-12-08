@@ -1,0 +1,21 @@
+Practical 9
+===========
+
+AIM:
+. Write a program to evaluate each of the following equations. (i) V=u + at
+          (ii) S= ut+1/2at^2 (iii) T=2*a+4b+9c (iv) H=√b2+p2
+
+RELEVANT DETAILS FROM THE PRACTICAL FILE:
+(ii) S= ut+1/2at^2 (iii) T=2*a+4b+9c (iv) H=√b2+p2
+Concept Used:
+1. Variables: Used to store values such as u, a, t, b, c, and p.
+2. Arithmetic Operators: Used to perform addition, subtraction, multiplication, and
+division.
+3. Mathematical Expressions: C allows mathematical equations to be written using
+√operators and variables.
+4. Input Function (scanf()): Used to accept values from the user.
+5. Output Function (printf()): Used to display calculated results.
+6. Operator Precedence: Determines the order in which mathematical operations are
+performed.
+7. Power Calculation: Multiplication is used to calculate squares such as \(t^2\),
+\(b^2\), and \(p^2\).
